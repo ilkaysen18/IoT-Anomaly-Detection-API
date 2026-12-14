@@ -2,7 +2,8 @@
 ---
 
 # IoT Anomaly Detection API
-###### Project: From Model to Production – Anomaly detection in an IoT setting using stream processing
+###### Project: From Model to Production
+Anomaly detection in an IoT setting using stream processing
 
 ---
 
