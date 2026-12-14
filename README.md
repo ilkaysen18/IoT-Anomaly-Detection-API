@@ -12,8 +12,6 @@ The main goal of this project is to develop an anomaly detection system that int
 ### Conceptual Architecture of the System
 
 
-description
-
 -
 
 Testing 123
@@ -25,3 +23,4 @@ Testing 123
 
 Testing 123
 Testing 123
+.
