@@ -1,7 +1,8 @@
 
 ---
 
-# **IoT Anomaly Detection API**
+<h1 style="border-bottom: none;"><b>IoT Anomaly Detection API</b></h1>
+
 Anomaly detection in an IoT setting using stream processing
 ###### Project: From Model to Production
 
@@ -9,6 +10,8 @@ Anomaly detection in an IoT setting using stream processing
 
 The main goal of this project is to develop an anomaly detection system that integrates with the production environment for a wind-turbine producing plant/factory.
 
-## **Conceptual Architecture of the System:**
+<h2 style="border-bottom: none;"><b>Conceptual Architecture of the System</b></h2>
+
+
 
 
