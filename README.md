@@ -1,4 +1,4 @@
-# IoT Anomaly Detection API
+### IoT Anomaly Detection API
  Anomaly detection in an IoT setting using stream processing
 
  The main goal of this project is to develop an anomaly detection system that integrates with the production environment for a wind-turbine producing plant/factory.
