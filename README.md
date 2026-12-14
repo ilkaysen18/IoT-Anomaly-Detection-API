@@ -13,5 +13,5 @@ The main goal of this project is to develop an anomaly detection system that int
 <h2 style="border-bottom: none;"><b>Conceptual Architecture of the System</b></h2>
 
 
-
+description
 
