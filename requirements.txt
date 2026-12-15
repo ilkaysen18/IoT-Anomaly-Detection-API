@@ -1,4 +1,4 @@
-# The txt file lists all the Python dependencies required.
+# This txt file lists all the Python dependencies required.
 
 flask>=3.0.0
 numpy>=1.26.0
