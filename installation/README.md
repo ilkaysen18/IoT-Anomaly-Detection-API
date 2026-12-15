@@ -2,6 +2,10 @@
 
 <br>
 
+### *First, INSTALL & SET UP the Program:*
+
+<br>
+
 ### 1. Clone the repository:
 ###### bash:
 git clone https://github.com/<ilkaysen18>/<IoT-Anomaly-Detection-API>.git
@@ -26,6 +30,10 @@ pip install -r requirements.txt
 
 <br>
 
+### _Next, RUN the Program on Python:_
+
+<br>
+
 ### 4. Preprocess data & train the model – for the Offline Training Pipeline:
 Trained model (.pkl) artifacts & testing_stream.csv are included in artifacts/ for API testing.
 
@@ -35,4 +43,47 @@ python preprocess_training.py
 
 <br>
 
-....
+### 5. Start the Flask RESTful API – in Terminal 1:
+Launch production inference on:
+http://127.0.0.1:5000 
+###### bash:
+python app.py
+
+<br>
+
+### 6. Verification of service – via browser or Postman:
+###### Verify health check with:
+GET
+http://127.0.0.1:5000/health
+
+<br>
+
+### 7. Run the real-time Stream Simulator – in Terminal 2:
+To stream live testing records/data through JSON:
+###### bash:
+python stream_simulator.py
+
+<br>
+
+### *Last of all, TEST the Data on Postman:*
+
+<br>
+
+### POST /predict:
+###### Method & URL: 
+POST
+http://127.0.0.1:5000/predict
+###### Header/s:
+Content-Type:
+application/json
+###### Request Example using JSON:
+{
+  "item_id": "WT-COMP-1042",
+  "temperature": 84.5,
+  "humidity": 68.2,
+  "sound_volume": 92.1
+}
+
+<br>
+
+### *Installation & Run Complete.*
