@@ -1,31 +1,32 @@
 # Installation & Run Instructions
 
-### Installation:
 
-#### Clone the repository
-###### bash
+### 1. Clone the repository:
+###### bash:
 git clone https://github.com/<ilkaysen18>/<IoT-Anomaly-Detection-API>.git
 cd <IoT-Anomaly-Detection-API>
 
-#### Create & activate a virtual environment
-_(optional, recommended)_
-###### bash
+
+### 2. Create & activate a virtual environment:
+Optional recommendation:
+###### bash:
 python -m venv .venv
-# For Windows:
+###### For Windows:
 .venv\Scripts\activate
-# macOS / Linux:
+###### macOS / Linux:
 source .venv/bin/activate
 
-#### Install dependencies:
-###### bash
+
+### 3. Install dependencies:
+###### bash:
 pip install -r requirements.txt
 
-### Running the Program:
 
-#### Preprocess data & train the model – for the Offline Training Pipeline:
+### 4. Preprocess data & train the model – for the Offline Training Pipeline:
 Trained model (.pkl) artifacts & testing_stream.csv are included in artifacts/ for API testing.
+
 You may run the following  to reproduce it:
-###### bash
+###### bash:
 python preprocess_training.py 
 
 
