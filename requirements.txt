@@ -1,1 +1,8 @@
+# The txt file lists all the Python dependencies required.
 
+flask>=3.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+kagglehub>=0.3.0
+requests>=2.31.0
