@@ -8,7 +8,7 @@ The main goal of this project is to develop an anomaly detection system, which i
 
 <img width="596" height="365" alt="image" src="https://github.com/user-attachments/assets/bff25d77-b04c-418f-991b-0f1bcd5d2723" />
 
-#### Structure / Quick Navigation
+#### Repository Structure / Quick Navigation
 - [.gitignore](.gitignore) – This is an auto-generated Python template, which ignores: environment, cache, & runtime files.
 - [requirements.txt](requirements.txt) – This lists the Python dependencies.
 - [preprocess_training.py](preprocess_training.py) – Offline Pipeline: ingestion (Kaggle), splitting training & testing sets.
