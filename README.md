@@ -20,5 +20,5 @@ The main goal of this project is to develop an anomaly detection system, which i
 - [stream_simulator.py](stream_simulator.py) – Real-time stream simulator: sends testing stream (CSV) as JSON to Flask.
 - [artifacts/](artifacts/) – This includes: the stored trained model, & the testing stream for reproducibility.
   - [anomaly_model.pkl](artifacts/anomaly_model.pkl) – Trained anomaly detection model.
-  - [testing_sensor_stream.csv](artifacts/testing_sensor_stream.csv) – Testing set for simulated JSON stream.
+  - [testing_stream.csv](artifacts/testing_stream.csv) – Testing set for simulated JSON stream.
   - [scaler.pkl](artifacts/scaler.pkl) – StandardScaler prevents data skew when serving the training set.
