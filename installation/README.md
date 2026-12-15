@@ -19,7 +19,7 @@ Optional recommendation:
 python -m venv .venv
 ###### For Windows:
 .venv\Scripts\activate
-###### macOS / Linux:
+###### For macOS / Linux:
 source .venv/bin/activate
 
 <br>
