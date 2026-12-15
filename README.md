@@ -18,3 +18,4 @@ The main goal of this project is to develop an anomaly detection system, which i
   - [anomaly_model.pkl](artifacts/anomaly_model.pkl) – Trained anomaly detection model.
   - [testing_stream.csv](artifacts/testing_stream.csv) – Testing set for simulated JSON stream.
   - [scaler.pkl](artifacts/scaler.pkl) – StandardScaler prevents data skew when serving the training set.
+- [Installation & Run Instructions](installation/README.md)
