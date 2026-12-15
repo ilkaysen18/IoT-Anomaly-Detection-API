@@ -1,11 +1,8 @@
 # IoT Anomaly Detection API
 ###### Project: From Model to Production
 
-<br>
-
 #### Goals
 The main goal of this project is to develop an anomaly detection system, which integrates with the production environment/system of a factory that produces machine components for wind turbines.
-
 
 #### Conceptual Architecture of the System
 
