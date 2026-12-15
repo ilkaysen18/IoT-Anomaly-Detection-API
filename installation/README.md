@@ -51,7 +51,7 @@ python app.py
 
 <br>
 
-### 6. Verification of service – via browser or Postman:
+### 6. Verify the service on your browser or Postman:
 ###### Verify health check with:
 GET
 http://127.0.0.1:5000/health
