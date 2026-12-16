@@ -6,17 +6,29 @@
 
 <br>
 
-### 1. Clone the repository:
-###### bash: 
+### 1. Download the GitHub repository
+Copy and paste the GitHub link in your browser:
+
+``` https://github.com/ilkaysen18/IoT-Anomaly-Detection-API ``` 
+
+Click: Code > Download ZIP
+
+<br>
+
+### 2. Open a System/Code Terminal on your device (e.g. Command Prompt, PowerShell)
+Type/Paste this in the terminal prompt (to clone the repository):
+
 ``` git clone https://github.com/ilkaysen18/IoT-Anomaly-Detection-API ```
 
 ``` cd IoT-Anomaly-Detection-API ```
 
 <br>
 
-### 2. Create & activate a virtual environment:
-Optional recommendation:
-###### bash: 
+### 3. Create & activate a virtual environment
+*Optional recommendation*
+
+Type:
+
 ``` python -m venv .venv ```
 
 ###### For Windows:
@@ -29,8 +41,9 @@ Optional recommendation:
 
 <br>
 
-### 3. Install dependencies:
-###### bash: 
+### 4. Install dependencies:
+Type/Paste: 
+
 ``` pip install -r requirements.txt ```
 
 <br>
@@ -39,26 +52,32 @@ Optional recommendation:
 
 <br>
 
-### 4. Preprocess data & train the model – for the Offline Training Pipeline:
+### 5. Preprocess data & train the model – for the Offline Training Pipeline:
 Trained model (.pkl) artifacts & testing_stream.csv are included in artifacts/ for API testing.
 
-You may run the following  to reproduce it:
-###### bash: 
+You may run the following to reproduce it.
+
+Type/Paste: 
+
 ``` python preprocess_training.py ```
 
 <br>
 
-### 5. Start the Flask RESTful API – in Terminal 1:
-###### Launch production inference on:
+### 6. Start the Flask RESTful API – in Terminal 1:
+Launch production inference on:
 
 ``` http://127.0.0.1:5000 ```
-###### bash: 
+
+Type/Paste: 
+
 ``` python app.py ```
 
 <br>
 
-### 6. Verify the service on your browser or Postman:
-###### Verify health check with the following:
+### 7. Verify the service on your browser or Postman:
+Verify health check with the following.
+
+Type/Paste: 
 
 ``` GET ```
 
@@ -66,9 +85,8 @@ You may run the following  to reproduce it:
 
 <br>
 
-### 7. Run the real-time Stream Simulator – in Terminal 2:
-To stream live testing records/data (JSON):
-###### bash: 
+### 8. Run the real-time Stream Simulator – in Terminal 2:
+To stream live testing records/data (JSON), type/paste: 
 ``` python stream_simulator.py ```
 
 <br>
@@ -77,7 +95,8 @@ To stream live testing records/data (JSON):
 
 <br>
 
-### 8. POST /predict:
+### 9. POST /predict:
+Type/ Paste the following.
 ###### Method & URL: 
 ``` POST ```
 
