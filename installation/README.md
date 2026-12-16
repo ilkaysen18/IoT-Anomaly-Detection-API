@@ -8,8 +8,9 @@
 
 ### 1. Clone the repository:
 ###### bash:
-git clone https://github.com/<ilkaysen18>/<IoT-Anomaly-Detection-API>.git
-cd <IoT-Anomaly-Detection-API>
+git clone https://github.com/ilkaysen18/IoT-Anomaly-Detection-API
+
+cd IoT-Anomaly-Detection-API
 
 <br>
 
@@ -38,8 +39,8 @@ pip install -r requirements.txt
 Trained model (.pkl) artifacts & testing_stream.csv are included in artifacts/ for API testing.
 
 You may run the following  to reproduce it:
-###### bash:
-python preprocess_training.py 
+bash:
+``` python preprocess_training.py ```
 
 <br>
 
