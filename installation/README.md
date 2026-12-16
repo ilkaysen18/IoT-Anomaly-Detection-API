@@ -7,27 +7,27 @@
 <br>
 
 ### 1. Clone the repository:
-###### bash:
-git clone https://github.com/ilkaysen18/IoT-Anomaly-Detection-API
+#### ``` bash: ```
+``` git clone https://github.com/ilkaysen18/IoT-Anomaly-Detection-API ```
 
-cd IoT-Anomaly-Detection-API
+``` cd IoT-Anomaly-Detection-API ```
 
 <br>
 
 ### 2. Create & activate a virtual environment:
 Optional recommendation:
-###### bash:
-python -m venv .venv
-###### For Windows:
-.venv\Scripts\activate
-###### For macOS / Linux:
-source .venv/bin/activate
+``` #### bash: ```
+``` python -m venv .venv ```
+``` #### For Windows: ```
+``` .venv\Scripts\activate ```
+``` #### For macOS / Linux: ```
+``` source .venv/bin/activate ```
 
 <br>
 
 ### 3. Install dependencies:
-###### bash:
-pip install -r requirements.txt
+``` #### bash: ```
+``` pip install -r requirements.txt ```
 
 <br>
 
@@ -39,30 +39,30 @@ pip install -r requirements.txt
 Trained model (.pkl) artifacts & testing_stream.csv are included in artifacts/ for API testing.
 
 You may run the following  to reproduce it:
-bash:
+#### ``` bash: ```
 ``` python preprocess_training.py ```
 
 <br>
 
 ### 5. Start the Flask RESTful API – in Terminal 1:
 Launch production inference on:
-http://127.0.0.1:5000 
-###### bash:
-python app.py
+``` http://127.0.0.1:5000 ```
+#### ``` bash: ```
+``` python app.py ```
 
 <br>
 
 ### 6. Verify the service on your browser or Postman:
-###### Verify health check with the following:
-GET
-http://127.0.0.1:5000/health
+Verify health check with the following:
+``` GET ```
+``` http://127.0.0.1:5000/health ```
 
 <br>
 
 ### 7. Run the real-time Stream Simulator – in Terminal 2:
 To stream live testing records/data through JSON:
-###### bash:
-python stream_simulator.py
+``` #### bash: ```
+``` python stream_simulator.py ```
 
 <br>
 
@@ -71,19 +71,19 @@ python stream_simulator.py
 <br>
 
 ### 8. POST /predict:
-###### Method & URL: 
-POST
-http://127.0.0.1:5000/predict
-###### Header/s:
-Content-Type:
-application/json
-###### Request Example using JSON:
-{
-  "item_id": "WT-COMP-1042",
-  "temperature": 84.5,
-  "humidity": 68.2,
-  "sound_volume": 92.1
-}
+#### Method & URL: 
+``` POST ```
+``` http://127.0.0.1:5000/predict ```
+#### Header/s:
+``` Content-Type: ```
+``` application/json ```
+#### Request Example using JSON:
+``` { ```
+```  "item_id": "WT-COMP-1042", ```
+```  "temperature": 84.5, ```
+```  "humidity": 68.2, ```
+```  "sound_volume": 92.1 ```
+``` } ```
 
 <br>
 
