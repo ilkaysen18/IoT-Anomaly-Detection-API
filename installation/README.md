@@ -86,7 +86,7 @@ To stream live testing records/data (JSON):
 ``` Content-Type: ```
 
 ``` application/json ```
-###### Request Example using JSON:
+###### Request Example (JSON):
 ``` { ```
 
 ```  "item_id": "WT-COMP-1042", ```
