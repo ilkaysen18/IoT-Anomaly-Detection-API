@@ -18,7 +18,7 @@ os.makedirs("artifacts", exist_ok=True)
 
 print("Downloading dataset via kagglehub..."
 dataset_path = kagglehub.dataset_download(
-		"dnkumars/industrial-equipment-monitoring-dataset"
+	"dnkumars/industrial-equipment-monitoring-dataset"
 )
 csv_files = [f for f in os.listdir(dataset_path) if f.endswith(".CSV)]
 raw_df = pd.read_csv(os.path.join(dataset_path, csv_files[0]))
