@@ -10,7 +10,7 @@ app = Flask(__name__)
 
 # Configures Monitoring & Logging (Ops):
 logging.basicConfig(
-	filename="artifacts/api_monitoring.log",
+    filename="artifacts/api_monitoring.log",
 	level=logging.INFO,
 	format="%(asctime)s | %(levelname)s | %(message)s",
 )
