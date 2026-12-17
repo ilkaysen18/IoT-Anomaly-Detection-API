@@ -110,8 +110,25 @@ Verify health check with the following.
 <br>
 
 ### 8. Run the real-time Stream Simulator – in Terminal 2:
-To stream live testing records/data (JSON), type/paste: 
-``` python stream_simulator.py ```
+To stream the live Testing records/data (JSON), type/paste these prompts into Terminal 2: 
+
+- Repeat Steps 2–3:
+  ###### Step 2:
+    ``` cd C:\Users\ilkay\Downloads\IoT-Anomaly-Detection-API-main ```
+
+    (with your own file location details of course!)
+
+    Hit enter.
+  ###### Step 3: 
+    ``` python -m venv .venv ```
+
+    ###### For Windows:
+    ``` .venv\Scripts\activate ```
+
+    ###### For macOS / Linux:
+    ``` source .venv/bin/activate ```
+- Followed by:
+    ``` python stream_simulator.py ```
 
 <br>
 
