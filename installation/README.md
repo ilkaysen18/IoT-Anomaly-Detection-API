@@ -77,23 +77,24 @@ Type/Paste:
 
 <br>
 
-### 6. Open 2 separate terminal tabs/windows
-Because *app.py* (Flask server) and *stream_simulator.py* (sensor stream) will be running at the same time, open 2 separate terminal tabs/windows – side by side.
+### 6. Start the Flask RESTful API:
+( You will launch the production inference on: *http://127.0.0.1:5000* )
 
-<br>
-
-### 7. Start the Flask RESTful API – in Terminal 1:
-Launch production inference on:
-
-``` http://127.0.0.1:5000 ```
-
-Type/Paste: 
+**So first of all, type/paste this:**
 
 ``` python app.py ```
 
+Next, leave Terminal 1 open – do not close it or type anything else.
+
+Open a second Terminal tab/window – Terminal 2.
+
+(The 2 separate Terminal tabs/windows are because *app.py* (the Flask server), and *stream_simulator.py* (the sensor stream), will be running at the same time.
+
+So keep both tabs/windows open.
+
 <br>
 
-### 8. Verify the service on your browser or Postman:
+### 7. Verify the service on your browser or Postman:
 Verify health check with the following.
 
 Type/Paste: 
@@ -104,7 +105,7 @@ Type/Paste:
 
 <br>
 
-### 9. Run the real-time Stream Simulator – in Terminal 2:
+### 8. Run the real-time Stream Simulator – in Terminal 2:
 To stream live testing records/data (JSON), type/paste: 
 ``` python stream_simulator.py ```
 
@@ -114,7 +115,7 @@ To stream live testing records/data (JSON), type/paste:
 
 <br>
 
-### 10. POST /predict:
+### 9. POST /predict:
 Type/Paste the following in Postman.
 ###### Method & URL: 
 ``` POST ```
