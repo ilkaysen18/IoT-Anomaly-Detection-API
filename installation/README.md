@@ -155,10 +155,15 @@ Next, open/visit the Postman Desktop App:
 - Paste the following Test Payload in the text editor box:
   
   ``` { ```
+  
   ```  "item_id": "WT-COMP-1042", ```
+
   ```  "temperature": 84.5, ```
+
   ```  "humidity": 68.2, ```
+
   ```  "sound_volume": 92.1 ```
+
   ``` } ```
 - Lastly, click to *Send* the request.
 
