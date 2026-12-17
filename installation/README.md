@@ -147,7 +147,7 @@ Next, open the Postman desktop app. You may download it from:
 
 Open a new tab in the app:
 
-- Type/Paste the following in the URL bar:
+- Type/Paste the following in the URL field:
   
   ``` http://127.0.0.1:5000/predict ```
 - Set the Method to: *POST*
