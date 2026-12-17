@@ -145,7 +145,7 @@ Next, in the Postman Desktop App (which is available at: *https://www.postman.co
 
 Open a new tab in the Postman Desktop App.
 
-- Type/Paste the following in the Request URL bar / URL field:
+- Type/Paste the following in the Request URL bar:
   ``` http://127.0.0.1:5000/predict ```
 - Set the Method to:
   ``` POST ```
