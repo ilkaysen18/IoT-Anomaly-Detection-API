@@ -97,7 +97,11 @@ So keep both tabs/windows open.
 ### 7. Verify the service on your browser or Postman:
 Verify health check with the following.
 
-Type/Paste: 
+###### Type this into a Web Browser:
+
+``` http://127.0.0.1:5000/health ```
+
+###### Or, type/paste this in Postman: 
 
 ``` GET ```
 
