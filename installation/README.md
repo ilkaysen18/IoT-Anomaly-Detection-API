@@ -141,11 +141,11 @@ To stream the live Testing records/data (JSON), type/paste these prompts into Te
 
 First of all, keep the Terminals running.
 
-Next, open the Postman Desktop App. You may download it from:
+Next, open the Postman desktop app. You may download it from:
 
 ``` https://www.postman.com ```
 
-Open a new tab in the Postman Desktop App:
+Open a new tab in the app:
 
 - Type/Paste the following in the Request URL bar:
   
