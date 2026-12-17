@@ -128,6 +128,7 @@ To stream the live Testing records/data (JSON), type/paste these prompts into Te
     ###### For macOS / Linux:
     ``` source .venv/bin/activate ```
 - Followed by:
+
     ``` python stream_simulator.py ```
 
 <br>
