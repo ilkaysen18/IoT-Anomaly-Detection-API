@@ -38,6 +38,15 @@ def get_alert_status(score: float) -> str:
     return "cold" # Normal range – No Anomaly.
 
 
+# Creates a URL to check the status (health).
+# Confirms Flask server is running/ready,
+# Without the need to send the sensor data:
+@app.route("/health", methods=["GET"])
+def health():
+    """Diagnostic endpoint verifies API availability and/or model is ready."""
+    return jsonify({"status": "online", "model": "IsolationForest-v1"}), 200
+
+
 # Binds URL path and HTTP method (e.g. POST /predict) to the Python function.
 # So Flask can execute the relevant code for client requests:
 @app.route("/predict", methods=["POST"])
@@ -68,7 +77,10 @@ def predict():
         score = float(model.decision_function(scaled_features)[0])
         alert_level = get_alert_status(score)
         latency_ms = round((time.time() - start_time) * 1000, 2)
-        # Where ms = Monitoring Score.
+        # Where ms = milliseconds (in response latency).
+        
+        # Response Latency is the interval between sending a request and receiving a response;
+        # measured in milliseconds.
         
         # 4.    Logs prediction & response latency for Monitoring (Ops):
         logging.info(
