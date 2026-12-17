@@ -13,20 +13,32 @@ Copy and paste the GitHub link in your browser:
 
 Click: Code > Download ZIP
 
+Once downloaded, extract the *main* folder from the *ZIP* file.
+
 <br>
 
 ### 2. Open a System/Code Terminal on your device (e.g. Command Prompt, PowerShell)
-Type/Paste this in the terminal prompt (to clone the repository):
+Type/Paste this in the terminal prompt:
 
-``` git clone https://github.com/ilkaysen18/IoT-Anomaly-Detection-API ```
+``` cd ```
 
-``` cd IoT-Anomaly-Detection-API ```
+Followed by dragging and dropping the downloaded & extracted *main* file.
+
+The prompt should look like this:
+
+``` cd C:\Users\ilkay\Downloads\IoT-Anomaly-Detection-API-main ```
+
+(with your own file location details of course!)
+
+Now hit enter.
 
 <br>
 
 ### 3. Create & activate a virtual environment
 *Optional recommendation*
-.venv is a hidden folder that stores an isolated Python virtual environment.
+
+***.venv*** creates a hidden folder that stores an isolated Python *virtual environment*.
+
 It's purpose is to keep the project's packages and dependencies separate from a device's global Python setup.
 
 Type:
@@ -65,7 +77,7 @@ Type/Paste:
 
 <br>
 
-### 6. Open 2 separate terminal tabls/windows
+### 6. Open 2 separate terminal tabs/windows
 Because *app.py* (Flask server) and *stream_simulator.py* (sensor stream) will be running at the same time, open 2 separate terminal tabs/windows – side by side.
 
 <br>
