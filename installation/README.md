@@ -138,27 +138,33 @@ To stream the live Testing records/data (JSON), type/paste these prompts into Te
 <br>
 
 ### 9. POST /predict:
-Type/Paste the following in Postman.
-###### Method & URL: 
-``` POST ```
 
-``` http://127.0.0.1:5000/predict ```
-###### Header/s:
-``` Content-Type: ```
+First of all, keep the Terminals running.
 
-``` application/json ```
-###### Request Example (JSON):
-``` { ```
+Next, in the Postman Desktop App (available at: *https://www.postman.com*),
 
-```  "item_id": "WT-COMP-1042", ```
+Open a new tab in the Postman Desktop App.
 
-```  "temperature": 84.5, ```
+- Type/Paste the following in the Request URL bar / URL field:
+  ``` http://127.0.0.1:5000/predict ```
+- Set the Method to:
+  ``` POST ```
+- Click: *Headers* > under *Key*, type/select: Content-Type > for *Value*, type/select: application/json.
+- Click: *Body* > select *raw* for Radio button > and *JSON* for the dropdown.
+- Paste the following Test Payload in the text editor box:
+  
+  ``` { ```
+  
+  ```  "item_id": "WT-COMP-1042", ```
 
-```  "humidity": 68.2, ```
+  ```  "temperature": 84.5, ```
 
-```  "sound_volume": 92.1 ```
+  ```  "humidity": 68.2, ```
 
-``` } ```
+  ```  "sound_volume": 92.1 ```
+
+  ``` } ```
+- Lastly, click to *Send* the request.
 
 <br>
 
