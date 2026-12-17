@@ -145,7 +145,8 @@ Next, open the Postman Desktop App. You may download it from:
 
 ``` https://www.postman.com ```
 
-- Open a new tab in the Postman Desktop App.
+Open a new tab in the Postman Desktop App:
+
 - Type/Paste the following in the Request URL bar:
   
   ``` http://127.0.0.1:5000/predict ```
