@@ -26,6 +26,8 @@ Type/Paste this in the terminal prompt (to clone the repository):
 
 ### 3. Create & activate a virtual environment
 *Optional recommendation*
+.venv is a hidden folder that stores an isolated Python virtual environment.
+It's purpose is to keep the project's packages and dependencies separate from a device's global Python setup.
 
 Type:
 
