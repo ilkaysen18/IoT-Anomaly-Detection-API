@@ -8,7 +8,7 @@ import requests
 #    The target Flask API/URL,
 #    The path to the Testing file (CSV),
 #    The time between each simulated sensor reading.
-API_URL = "http://127.0.0"
+API_URL = "http://127.0.0.1:5000/predict"
 STREAM_FILE = "artifacts/testing_stream.csv"
 INTERVAL_SECONDS = 1.5
 
