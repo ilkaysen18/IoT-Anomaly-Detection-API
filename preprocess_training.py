@@ -16,11 +16,11 @@ os.makedirs("artifacts", exist_ok=True)
 #    1.    DATA INGESTION  (Kreuzberger et al., 2023):
 # =====================================================================
 
-print("Downloading dataset via kagglehub..."
+print("Downloading dataset via kagglehub...")
 dataset_path = kagglehub.dataset_download(
 	"dnkumars/industrial-equipment-monitoring-dataset"
 )
-csv_files = [f for f in os.listdir(dataset_path) if f.endswith(.CSV)]
+csv_files = [f for f in os.listdir(dataset_path) if f.lower().endswith(".csv")]
 raw_df = pd.read_csv(os.path.join(dataset_path, csv_files[0]))
 print(f"Raw dataset loaded: {len(raw_df)} rows")
 
@@ -36,6 +36,7 @@ schema_structure = {
 	"vibration": "sound_volume", # Acoustic/Vibration proxy
 	"faulty": "is_anomaly",
 }
+df = raw_df[list(schema_structure.keys())].rename(columns=schema_structure)
 df = df.drop_duplicates().dropna(
 	subset=["temperature", "humidity", "sound_volume"]
 )
@@ -47,9 +48,9 @@ df = df[(df["humidity"].between(0, 100)) & (df["sound_volume"] >= 0)]
 # =====================================================================
 
 # For the features/variables:
-FEATURES = ["temparature", "humidity", "sound_volume"]
+FEATURES = ["temperature", "humidity", "sound_volume"]
 X = df[FEATURES]
-y = df("is_anomaly)
+y = df["is_anomaly"]
 
 # Split BEFORE scaling – to prevent data leakage:
 X_train, X_test, y_train, y_test = train_test_split(
@@ -59,7 +60,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 # Save stored testing set fır simulated real-time (JSON) streaming:
 stream_df = X_test.copy()
 stream_df["ground_truth"] = y_test.values
-stream_df.to_csv("artifacts/testing_stream.csv" index=False)
+stream_df.to_csv("artifacts/testing_stream.csv", index=False)
 
 
 # =====================================================================
@@ -118,7 +119,7 @@ tn, fp, fn, tp = confusion_matrix(y_test, y_pred).ravel()
 print("\n=== Offline Validation: Confusion Matrix ===")
 print(f"True Negatives (TN = Valid Normal Results):			{tn}")
 print(f"False Positives (FP = False Alerts):				{fp}")
-print(f"False Negatives (FP = Missed Alerts/Anomalies):		{fn}")
+print(f"False Negatives (FN = Missed Alerts/Anomalies):		{fn}")
 print(f"True Positives (TP = Anomolies Correctly Alerted):	{tp}\n")
 print("=== Classification Report ===")
 print(classification_report(y_test, y_pred))
@@ -135,7 +136,7 @@ with open("artifacts/anomaly_model.pkl", "wb") as f:
 	pickle.dump(model, f)
 
 print("Success! Saved the following artifacts to artifacts/:")
-print(" – artifacts/scaler .pkl")
+print(" – artifacts/scaler.pkl")
 print(" – artifacts/anomaly_model.pkl")
 print(f" – artifacts/testing_stream.csv ({len(stream_df)} streaming records)")
 
