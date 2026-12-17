@@ -20,7 +20,7 @@ print("Downloading dataset via kagglehub..."
 dataset_path = kagglehub.dataset_download(
 	"dnkumars/industrial-equipment-monitoring-dataset"
 )
-csv_files = [f for f in os.listdir(dataset_path) if f.endswith(".CSV)]
+csv_files = [f for f in os.listdir(dataset_path) if f.endswith(.CSV)]
 raw_df = pd.read_csv(os.path.join(dataset_path, csv_files[0]))
 print(f"Raw dataset loaded: {len(raw_df)} rows")
 
